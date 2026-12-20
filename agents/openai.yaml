@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo Trace Film"
+  short_description: "Trace a fixed logo over moving footage and match cuts"
+  default_prompt: "Use $logo-trace-film to plan and render a logo reveal from my footage and vector paths."

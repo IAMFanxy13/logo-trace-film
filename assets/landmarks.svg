@@ -1,0 +1,43 @@
+<svg xmlns:xlink='http://www.w3.org/1999/xlink' xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title">
+ <title id="title">Four corresponding landmarks on a 1200 by 720 dial and a 960 by 540 canvas</title>
+ <defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+   <path d="M0 22V0H22" fill="none" stroke="#7ba9be" stroke-width=".6" opacity=".24"/>
+  </pattern>
+  <g id="points" fill="#42ded8" stroke="#081628" stroke-width="2">
+   <circle cy="-61.2" r="7"/><circle cx="61.2" r="7"/><circle cy="61.2" r="7"/><circle cx="-61.2" r="7"/>
+  </g>
+ </defs>
+ <rect width="1200" height="390" rx="20" fill="#0b1726"/>
+ <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+  <g font-size="19" font-weight="bold" letter-spacing="2">
+   <text x="287" y="42" fill="#ffbb7e">01   /   SOURCE   •   1200 × 720</text>
+   <text x="911" y="42" fill="#7deae1">02   /   CANVAS   •   960 × 540</text>
+  </g>
+  <g transform="translate(287 214)">
+   <rect x="-255" y="-153" width="510" height="306" rx="8" fill="#191619" stroke="#68503e"/>
+   <g fill="none">
+    <circle r="133" stroke="#674638"/><circle r="106" stroke="#654430" stroke-width="5"/>
+    <circle r="84" stroke="#b88458" stroke-width="12" stroke-dasharray="1 4.28"/>
+    <circle r="61.2" stroke="#f9a45f" stroke-width="5"/>
+   </g>
+   <use xlink:href="#points"/>
+   <g font-size="18" font-weight="bold" fill="white" stroke="#191619" stroke-width="7" paint-order="stroke">
+    <text y="-89">A (600, 216)</text><text x="152" y="6">B (744, 360)</text>
+    <text y="101">C (600, 504)</text><text x="-152" y="6">D (456, 360)</text>
+   </g>
+  </g>
+  <path d="M564 214H655M637 196L655 214L637 232" stroke="#79eee2" stroke-width="4" fill="none"/>
+  <g transform="translate(911 214)">
+   <rect x="-204" y="-114.75" width="408" height="229.5" rx="6" fill="url(#grid)" stroke="#316b80"/>
+   <path d="M-204 0H204M0 -114V114" stroke="#407582" stroke-dasharray="3 4"/>
+   <circle r="61.2" fill="none" stroke="white" stroke-width="3"/>
+   <use xlink:href="#points"/>
+   <g font-size="18" font-weight="bold" fill="white" stroke="#0b1726" stroke-width="7" paint-order="stroke">
+    <text y="-80">A (480, 126)</text><text x="135" y="6">B (624, 270)</text>
+    <text y="92">C (480, 414)</text><text x="-135" y="6">D (336, 270)</text>
+   </g>
+   <text y="147" font-size="17" fill="#8daebf">Δx = −120 px     /     Δy = −90 px</text>
+  </g>
+ </g>
+</svg>

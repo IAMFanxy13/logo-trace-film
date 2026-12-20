@@ -1,0 +1,51 @@
+<svg xmlns:xlink='http://www.w3.org/1999/xlink' xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-labelledby="title">
+  <title id="title">Logo Trace Film — Film tools for AI agents</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25">
+      <stop stop-color="#070d1a"/><stop offset=".6" stop-color="#0d1b2c"/><stop offset="1" stop-color="#092e38"/>
+    </linearGradient>
+    <linearGradient id="ink"><stop stop-color="#e2ffff"/><stop offset=".5" stop-color="#36efe5"/><stop offset="1" stop-color="#7daeff"/></linearGradient>
+    <linearGradient id="ring" x2="0" y2="1"><stop stop-color="#ffd798"/><stop offset="1" stop-color="#ff682c"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 30V0H30" fill="none" stroke="#83cfea" stroke-width=".75" opacity=".22"/>
+    </pattern>
+    <clipPath id="panel"><rect width="1200" height="308" rx="22"/></clipPath>
+    <path id="wave" d="M-226 0H-128 C-70 0 -83 -88 -42 -88 C0 -88 0 88 42 88 C83 88 70 0 128 0H226"/>
+    <filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="308" fill="url(#bg)"/>
+    <path d="M750 0H1200V308H598Z" fill="url(#grid)"/>
+    <g transform="translate(937 154)" fill="none">
+      <circle r="206" stroke="#1d465a"/>
+      <circle r="184" stroke="#37778b" stroke-dasharray="1 7" stroke-width="9"/>
+      <circle r="155" stroke="#e8f8ff" stroke-width="1" stroke-dasharray="10 71.16" opacity=".5"/>
+      <path d="M-250 0H255 M0 -170V170" stroke="#2d6170" stroke-dasharray="3 5"/>
+      <circle r="130" stroke="#52c7dd" stroke-dasharray="1 6" stroke-width="6"/>
+      <circle r="106" stroke="#f8a063" stroke-width="10" filter="url(#glow)" opacity=".25"/>
+      <g transform="scale(.74)" stroke-linecap="round">
+        <path d="M0 -144 A144 144 0 0 0 0 144" stroke="url(#ring)" stroke-width="7"/>
+        <use xlink:href="#wave" stroke="#0b2230" stroke-width="24"/>
+        <use xlink:href="#wave" stroke="#00edfa" stroke-width="13" opacity=".35" filter="url(#glow)"/>
+        <use xlink:href="#wave" stroke="url(#ink)" stroke-width="7"/>
+        <path d="M142 -24 A144 144 0 0 1 142 24" stroke="#0b2230" stroke-width="24"/>
+        <path d="M0 -144 A144 144 0 0 1 0 144" stroke="url(#ring)" stroke-width="7"/>
+      </g>
+      <path d="M-194 -94V-113H-175 M194 -94V-113H175 M-194 94V113H-175 M194 94V113H175" stroke="#69e1df" stroke-width="2"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <circle cx="65" cy="63" r="5" fill="#3ae6db"/>
+      <text x="84" y="69" font-size="16" letter-spacing="3" font-weight="bold" fill="#8dece6">MOTION DESIGN   /   AGENT SKILL</text>
+      <text x="56" y="154" font-size="78" font-weight="bold" letter-spacing="-3" fill="#f4faff">Logo Trace Film</text>
+      <text x="61" y="199" font-size="24" fill="#bfd1df">Draw a logo along the edges of moving footage.</text>
+      <g font-size="14" font-weight="bold" letter-spacing="1.6" fill="#b9f3ff">
+        <rect x="62" y="236" width="136" height="32" rx="16" fill="#103442"/>
+        <text x="130" y="257" text-anchor="middle">SVG PATHS</text>
+        <rect x="211" y="236" width="164" height="32" rx="16" fill="#103442"/>
+        <text x="293" y="257" text-anchor="middle">TRACKING</text>
+        <rect x="388" y="236" width="147" height="32" rx="16" fill="#372a2b"/>
+        <text x="461" y="257" text-anchor="middle" fill="#ffbc92">4K EXPORT</text>
+      </g>
+    </g>
+  </g>
+</svg>
